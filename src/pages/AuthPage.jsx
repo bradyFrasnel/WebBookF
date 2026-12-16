@@ -153,7 +153,7 @@ export default function AuthPage() {
           activateLockout(waitSec);
           setError(
             err.message ||
-              "Trop de tentatives infructueuses (5/5). Veuillez patienter 5 minutes avant de réessayer."
+              "Trop de tentatives infructueuses . Veuillez patienter 5 minutes avant de réessayer."
           );
         } else {
           let count = 1;

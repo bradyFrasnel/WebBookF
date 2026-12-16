@@ -2,7 +2,7 @@
   "id": "/",
   "name": "WebBook",
   "short_name": "WebBook",
-  "description": "Centralisez, organisez par catégories et retrouvez rapidement tous vos sites web et favoris.",
+  "description": "Centralisez, organisez par catégories et retrouvez rapidement tous vos sites web favoris.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
